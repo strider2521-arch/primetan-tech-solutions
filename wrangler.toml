@@ -1,0 +1,14 @@
+name = "primetan-tech-solutions"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "dist"
+
+[env.production]
+routes = [
+  { pattern = "primetan.tech", custom_domain = true },
+  { pattern = "www.primetan.tech", custom_domain = true }
+]
+
+[env.preview]
+routes = [
+  { pattern = "primetan.pages.dev" }
+]

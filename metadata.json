@@ -1,0 +1,18 @@
+{
+  "name": "PRIMETAN Tech Solutions",
+  "description": "Premium managed IT services, web development, and digital marketing for UK businesses. Serving London, Birmingham, and Manchester.",
+  "url": "https://primetan.tech",
+  "framework": "vite",
+  "deploy": {
+    "vercel": {
+      "framework": "vite",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist"
+    },
+    "cloudflare": {
+      "type": "pages",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist"
+    }
+  }
+}
